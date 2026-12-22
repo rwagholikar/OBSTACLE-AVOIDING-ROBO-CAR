@@ -1,4 +1,3 @@
-<img width="640" height="360" alt="demo gif" src="https://github.com/user-attachments/assets/35408238-d453-499f-b33b-2f806185e169" />
 # Obstacle Avoiding Robot | Arduino-Based Autonomous Vehicle
 
 An Arduino-based autonomous 4WD obstacle-avoiding robot car designed to detect obstacles in real time and navigate around them without human intervention.
@@ -18,6 +17,9 @@ An Arduino-based autonomous 4WD obstacle-avoiding robot car designed to detect o
 - **Actuators:** 4× BO DC Geared Motors
 - **Power:** Rechargeable Li-ion battery pack with voltage regulation
 - **Programming:** Embedded C/C++ (Arduino IDE)
+
+<img width="640" height="360" alt="demo gif" src="https://github.com/user-attachments/assets/e458ff33-20c6-4304-82df-443ac799016a" />
+
 
 ## Wiring Pinout
 
