@@ -1,3 +1,4 @@
+<img width="640" height="360" alt="demo gif" src="https://github.com/user-attachments/assets/35408238-d453-499f-b33b-2f806185e169" />
 # Obstacle Avoiding Robot | Arduino-Based Autonomous Vehicle
 
 An Arduino-based autonomous 4WD obstacle-avoiding robot car designed to detect obstacles in real time and navigate around them without human intervention.
